@@ -1,0 +1,28 @@
+:root {
+    --main-color: #1b8057;
+    --sec-color: #f8c519;
+    --childmain-color: #30a274;
+    --section-color: #f4f4f4;
+    --list-color: #e9e9e9;
+    --t-margin: 100px;
+}
+.profile,
+.main-profile {
+    margin-top: var(--t-margin);
+    margin-bottom: var(--t-margin);
+}
+
+.edit-but {
+    width: fit-content;
+    background-color: var(--main-color);
+}
+@media (max-width: 992px) {
+    .main-profile .pro {
+        flex-direction: column;
+    }
+}
+.main-profile img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+}
